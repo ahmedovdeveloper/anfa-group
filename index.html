@@ -1,566 +1,642 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ANFA Group — Aziz G. Mihliev</title>
-  <meta name="description"
-    content="ANFA Group of Companies — ventures across pharmaceuticals, wellness, labs, print, advisory, and cricket development in Uzbekistan, led by Aziz G. Mihliev." />
-  <meta property="og:title" content="ANFA Group — Aziz G. Mihliev" />
-  <meta property="og:description" content="Entrepreneur & Builder of Prime-Time Markets: ANFA Group, CFU, and more." />
-  <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#0A2540" />
-  <style>
-    :root {
-      --navy: #0A2540;
-      --green: #139847;
-      --azure: #00AEEF;
-      --dark: #101623;
-      --muted: #6B7280;
-      --bg: #FFFFFF;
-      --soft: #F4F6F8;
-      --card: #FAFBFC;
-      --ring: rgba(19, 152, 71, .25);
-      --gradient: linear-gradient(135deg, var(--navy) 0%, #0d335d 100%);
-    }
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ANFA Group — Aziz G. Mihliev</title>
+    <meta name="description"
+        content="ANFA Group of Companies — ventures across pharmaceuticals, wellness, healthcare, print, advisory and cricket development in Uzbekistan, led by Aziz G. Mihliev.">
+    <meta property="og:title" content="ANFA Group — Aziz G. Mihliev">
+    <meta property="og:description" content="Entrepreneur & Builder of Prime-Time Markets: ANFA Group, CFU, and more.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#142e38">
+    <style>
+        :root {
+            --ink: #142e38;
+            --muted: #5e6b6c;
+            --paper: #f7f5ef;
+            --line: #d9ded6;
+            --accent: #9d7947
+        }
 
-    * {
-      box-sizing: border-box
-    }
+        * {
+            box-sizing: border-box
+        }
 
-    html,
-    body {
-      margin: 0;
-      padding: 0;
-      background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 25%, #cbd5e1 50%, #e2e8f0 75%, #f1f5f9 100%);
-      background-attachment: fixed;
-      background-size: 400% 400%;
-      animation: gradientShift 15s ease infinite;
-      color: var(--dark);
-      font-family: 'Inter', system-ui, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
-      scroll-behavior: smooth;
-      position: relative;
-    }
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 25px
+        }
 
-    body::before {
-      content: '';
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background:
-        radial-gradient(circle at 20% 50%, rgba(10, 37, 64, 0.05) 0%, transparent 50%),
-        radial-gradient(circle at 80% 20%, rgba(19, 152, 71, 0.05) 0%, transparent 50%),
-        radial-gradient(circle at 40% 80%, rgba(0, 174, 239, 0.05) 0%, transparent 50%);
-      animation: float 20s ease-in-out infinite;
-      pointer-events: none;
-      z-index: -1;
-    }
+        body {
+            margin: 0;
+            color: var(--ink);
+            background: var(--paper);
+            font: 17px/1.7 Arial, Helvetica, sans-serif
+        }
 
-    @keyframes gradientShift {
-      0%,
-      100% {
-        background-position: 0% 50%;
-      }
-      50% {
-        background-position: 100% 50%;
-      }
-    }
+        a {
+            color: inherit;
+            text-underline-offset: 5px
+        }
 
-    @keyframes float {
-      0%,
-      100% {
-        transform: translateY(0px) scale(1);
-      }
-      33% {
-        transform: translateY(-20px) scale(1.02);
-      }
-      66% {
-        transform: translateY(10px) scale(0.98);
-      }
-    }
+        a:hover {
+            color: #8a612f
+        }
 
-    /* Header */
-    .nav-header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(255, 255, 255, 0.9);
-      backdrop-filter: blur(20px);
-      border-bottom: 1px solid rgba(229, 231, 235, 0.3);
-      transition: all 0.3s ease;
-      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.05);
-    }
+        a:focus-visible,
+        button:focus-visible {
+            outline: 3px solid #ba873d;
+            outline-offset: 5px
+        }
 
-    .nav-container {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 14px 28px;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
+        .wrap {
+            max-width: 1200px;
+            margin: auto;
+            padding: 0 48px
+        }
 
-    .logo-header {
-      width: 56px;
-      transition: transform .3s ease;
-    }
+        .skip {
+            position: absolute;
+            top: -80px;
+            background: white;
+            padding: 12px;
+            z-index: 10
+        }
 
-    .logo-header:hover {
-      transform: scale(1.08);
-    }
+        .skip:focus {
+            top: 0
+        }
 
-    .container {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 24px
-    }
+        header {
+            border-bottom: 1px solid var(--line)
+        }
 
-    /* Hero */
-    .hero {
-      display: grid;
-      grid-template-columns: 160px 1fr;
-      gap: 32px;
-      align-items: center;
-      margin: 60px auto 24px;
-      padding: 40px;
-      background: rgba(255, 255, 255, 0.9);
-      backdrop-filter: blur(12px);
-      border: 1px solid rgba(255, 255, 255, 0.4);
-      border-radius: 24px;
-      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.08);
-    }
+        .header {
+            height: 98px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px
+        }
 
-    .avatar {
-      width: 160px;
-      height: 210px;
-      border-radius: 20px;
-      object-fit: cover;
-      border: 4px solid rgba(255, 255, 255, 0.8);
-      box-shadow: 0 12px 36px rgba(16, 22, 35, 0.12);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
+        .brand {
+            text-decoration: none;
+            letter-spacing: 4px;
+            font-size: 23px;
+            font-weight: 700
+        }
 
-    .avatar:hover {
-      transform: translateY(-4px) scale(1.04);
-      box-shadow: 0 16px 44px rgba(16, 22, 35, 0.18);
-    }
+        .brand small {
+            font-size: 10px;
+            display: block;
+            letter-spacing: 3px;
+            line-height: 1.2;
+            font-weight: 400
+        }
 
-    .hero h1 {
-      font-size: clamp(30px, 4vw, 46px);
-      line-height: 1.15;
-      margin: 0;
-      color: var(--navy);
-      font-weight: 700;
-    }
+        nav {
+            display: flex;
+            gap: 28px;
+            font-size: 14px
+        }
 
-    .subline {
-      font-size: clamp(17px, 2.2vw, 20px);
-      margin: .75rem 0 0;
-      color: var(--dark);
-      opacity: 1;
-      transition: opacity .4s ease;
-      font-weight: 500;
-    }
+        nav a {
+            text-decoration: none
+        }
 
-    .subline.fading {
-      opacity: 0
-    }
+        .eyebrow {
+            text-transform: uppercase;
+            font-size: 11px;
+            letter-spacing: 2.5px;
+            font-weight: 700;
+            color: var(--muted)
+        }
 
-    .pill {
-      display: inline-block;
-      background: linear-gradient(135deg, var(--green), var(--azure));
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      font-weight: 800;
-    }
+        .hero {
+            display: grid;
+            grid-template-columns: 1.05fr 1fr;
+            gap: 60px;
+            padding-top: 72px;
+            padding-bottom: 70px;
+            align-items: center
+        }
 
-    .status-bar {
-      display: flex;
-      gap: 18px;
-      margin-top: 20px;
-      flex-wrap: wrap;
-    }
+        h1,
+        h2,
+        h3 {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-weight: 400;
+            line-height: 1.14
+        }
 
-    .status-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(236, 253, 245, 0.95);
-      border: 1px solid rgba(209, 250, 229, 0.7);
-      color: #065f46;
-      padding: 8px 14px;
-      border-radius: 24px;
-      font-size: 14px;
-      font-weight: 600;
-      backdrop-filter: blur(5px);
-      box-shadow: 0 2px 8px rgba(0, 0, 0, .05);
-    }
+        h1 {
+            font-size: 76px;
+            letter-spacing: -3px;
+            margin: 22px 0
+        }
 
-    .status-dot {
-      width: 10px;
-      height: 10px;
-      background: #10b981;
-      border-radius: 50%;
-      animation: pulse 2s infinite;
-    }
+        h1 span {
+            display: block
+        }
 
-    @keyframes pulse {
-      0%,
-      100% {
-        opacity: 1;
-      }
-      50% {
-        opacity: .5;
-      }
-    }
+        h2 {
+            font-size: 40px;
+            letter-spacing: -1px;
+            margin: 14px 0 24px
+        }
 
-    /* Companies */
-    .companies {
-      background-color: rgba(255, 255, 255, 0.9);
-      padding: 70px 20px;
-      color: black;
-      border-radius: 20px;
-      font-family: 'Inter', sans-serif;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, .05);
-    }
+        h3 {
+            font-size: 25px;
+            margin: 10px 0 15px
+        }
 
-    .section-title {
-      text-align: center;
-      font-size: 2.4rem;
-      margin-bottom: 48px;
-      position: relative;
-      font-weight: 700;
-      color: var(--navy);
-    }
+        .hero .roles {
+            font-size: 19px;
+            max-width: 450px;
+            line-height: 1.6
+        }
 
-    .section-title::after {
-      content: "";
-      display: block;
-      width: 90px;
-      height: 4px;
-      margin: 12px auto 0;
-      background: linear-gradient(90deg, #4f46e5, #06b6d4);
-      border-radius: 3px;
-    }
+        .hero .intro {
+            color: var(--muted);
+            max-width: 440px
+        }
 
-    .companies-grid {
-      display: grid;
-      gap: 2.5rem;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    }
+        .actions {
+            display: flex;
+            gap: 13px;
+            flex-wrap: wrap;
+            margin-top: 28px
+        }
 
-    .company-card {
-      position: relative;
-      background: #fff;
-      border-radius: 18px;
-      overflow: hidden;
-      padding: 24px;
-      text-align: center;
-      backdrop-filter: blur(12px);
-      border: 1px solid rgba(229, 231, 235, 0.5);
-      transition: transform .3s ease, box-shadow .3s ease;
-      cursor: pointer;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, .05);
-    }
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 26px;
+            padding: 13px 19px;
+            background: var(--ink);
+            color: white;
+            text-decoration: none;
+            font-size: 14px
+        }
 
-    .company-card:hover {
-      transform: translateY(-10px) scale(1.02);
-      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.12);
-    }
+        .button:hover {
+            background: #294954;
+            color: white
+        }
 
-    .company-logo {
-      width: 140px;
-      height: 120px;
-      margin-bottom: 16px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, .08);
-    }
+        .button.secondary {
+            background: transparent;
+            color: var(--ink);
+            border: 1px solid #a6b0ab
+        }
 
-    .hover-info {
-      position: absolute;
-      inset: 0;
-      background: rgba(10, 37, 64, 0.9);
-      color: #fff;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      padding: 24px;
-      opacity: 0;
-      transition: opacity .3s ease;
-    }
+        .button.secondary:hover {
+            background: transparent;
+            color: #8a612f
+        }
 
-    .company-card:hover .hover-info,
-    .company-card.active .hover-info {
-      opacity: 1;
-    }
+        .portrait {
+            margin: 0;
+            position: relative
+        }
 
-    .visit-btn {
-      padding: 10px 18px;
-      background: linear-gradient(90deg, #06b6d4, #4f46e5);
-      color: #fff;
-      border-radius: 10px;
-      text-decoration: none;
-      font-weight: 500;
-      transition: background .3s;
-      margin-top: 12px;
-    }
+        .portrait img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            object-position: 54% 30%;
+            display: block
+        }
 
-    .visit-btn:hover {
-      background: linear-gradient(90deg, #4f46e5, #06b6d4);
-    }
+        .portrait figcaption {
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            padding-top: 14px;
+            color: var(--muted)
+        }
 
-    /* CTA */
-    .cta {
-      text-align: center;
-      margin: 70px 0;
-    }
+        .ribbon {
+            border-top: 1px solid var(--line);
+            border-bottom: 1px solid var(--line);
+            padding: 22px 0;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            font-size: 12px;
+            letter-spacing: 1px;
+            text-transform: uppercase
+        }
 
-    .cta h4 {
-      font-size: 1.7rem;
-      margin-bottom: 16px;
-      color: var(--navy);
-    }
+        .ribbon span:first-child {
+            color: var(--accent)
+        }
 
-    .btn {
-      display: inline-block;
-      margin-top: 14px;
-      padding: 12px 24px;
-      background: var(--navy);
-      color: #fff;
-      border-radius: 10px;
-      text-decoration: none;
-      font-weight: 600;
-      transition: .3s;
-      box-shadow: 0 6px 20px rgba(0, 0, 0, .1);
-    }
+        .section {
+            padding: 76px 0;
+            border-bottom: 1px solid var(--line)
+        }
 
-    .btn:hover {
-      background: #0d335d;
-      transform: translateY(-2px);
-    }
+        .section-head {
+            display: flex;
+            justify-content: space-between;
+            gap: 30px;
+            align-items: end
+        }
 
-    /* Footer */
-    footer {
-      text-align: center;
-      color: #6b7280;
-      font-size: 14px;
-      margin: 40px 0 20px;
-      padding: 28px 0;
-      border-top: 1px solid rgba(229, 231, 235, 0.3);
-      background: rgba(255, 255, 255, 0.75);
-      backdrop-filter: blur(10px);
-    }
+        .section-head p {
+            max-width: 470px;
+            color: var(--muted);
+            font-size: 16px
+        }
 
-    /* Animations */
-    .fade-in {
-      opacity: 0;
-      transform: translateY(20px);
-      transition: opacity .8s ease, transform .8s ease;
-    }
+        .companies {
+            margin-top: 28px
+        }
 
-    .fade-in.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
+        .company {
+            display: grid;
+            grid-template-columns: 130px 1fr 120px;
+            gap: 32px;
+            border-top: 1px solid var(--line);
+            padding: 28px 0;
+            align-items: center
+        }
 
-@media (max-width: 480px) {
-  .hero {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    padding: 20px 16px;
-    margin: 40px auto 20px;
-  }
-  .hero h1 {
-    font-size: 22px;
-  }
-  .subline {
-    font-size: 15px;
-  }
-  .status-badge {
-    font-size: 12px;
-    padding: 6px 10px;
-  }
-  .company-logo {
-    width: 100px;
-    height: auto;
-  }
-  .section-title {
-    font-size: 1.6rem;
-  }
-  .cta h4 {
-    font-size: 1.3rem;
-  }
-  .btn {
-    padding: 10px 18px;
-    font-size: 14px;
-  }
-  footer {
-    font-size: 12px;
-    padding: 20px 0;
-  }
-}
+        .company img {
+            width: 130px;
+            height: 100px;
+            object-fit: contain;
+            background: white;
+            border: 1px solid var(--line);
+            padding: 8px;
+            display: block
+        }
 
-  </style>
+        .company h3 {
+            font-size: 27px;
+            margin: 0 0 8px
+        }
+
+        .company p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 15px;
+            line-height: 1.65
+        }
+
+        .company .detail {
+            margin-top: 6px
+        }
+
+        .company>a {
+            font-size: 13px;
+            text-align: right
+        }
+
+        .connect {
+            background: var(--ink);
+            color: var(--paper);
+            padding: 68px 0
+        }
+
+        .connect .eyebrow {
+            color: #c2b18b
+        }
+
+        .connect h2 {
+            font-size: 42px
+        }
+
+        .connect p {
+            color: #c9d2d0
+        }
+
+        .connect a:hover {
+            color: #dfc99f
+        }
+
+        .split {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 70px
+        }
+
+        .contacts a {
+            padding: 16px 0;
+            border-bottom: 1px solid #466069;
+            text-decoration: none;
+            font-size: 15px;
+            display: flex;
+            justify-content: space-between;
+            max-width: 520px
+        }
+
+        .email {
+            font-family: Georgia, serif;
+            font-size: 26px
+        }
+
+        footer {
+            padding: 26px 0;
+            font-size: 12px;
+            color: var(--muted)
+        }
+
+        footer .wrap {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px
+        }
+
+        @media(max-width:850px) {
+            .wrap {
+                padding: 0 28px
+            }
+
+            .hero {
+                gap: 30px
+            }
+
+            h1 {
+                font-size: 59px
+            }
+
+            .portrait img {
+                height: 440px
+            }
+
+            .split {
+                gap: 35px;
+                grid-template-columns: 1fr 1.7fr
+            }
+
+            .ribbon {
+                font-size: 10px
+            }
+
+            .section-head {
+                display: block
+            }
+        }
+
+        @media(max-width:600px) {
+            .wrap {
+                padding: 0 22px
+            }
+
+            .header {
+                height: auto;
+                min-height: 100px;
+                align-items: flex-start;
+                padding-top: 23px;
+                padding-bottom: 20px;
+                gap: 18px;
+                flex-direction: column
+            }
+
+            nav {
+                gap: 22px;
+                font-size: 12px
+            }
+
+            .brand {
+                font-size: 19px
+            }
+
+            .brand small {
+                display: none
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                padding-top: 40px;
+                padding-bottom: 35px;
+                gap: 32px
+            }
+
+            h1 {
+                font-size: 52px;
+                margin: 14px 0
+            }
+
+            .hero .roles {
+                font-size: 17px
+            }
+
+            .portrait img {
+                height: 390px
+            }
+
+            .ribbon {
+                flex-wrap: wrap;
+                gap: 8px 20px
+            }
+
+            .split {
+                grid-template-columns: 1fr;
+                gap: 25px
+            }
+
+            .section {
+                padding: 46px 0
+            }
+
+            h2 {
+                font-size: 34px
+            }
+
+            .company {
+                grid-template-columns: 90px 1fr;
+                gap: 16px;
+                padding: 24px 0;
+                align-items: start
+            }
+
+            .company img {
+                width: 90px;
+                height: 72px
+            }
+
+            .company h3 {
+                font-size: 23px
+            }
+
+            .company>a {
+                grid-column: 2;
+                text-align: left
+            }
+
+            .connect {
+                padding: 48px 0
+            }
+
+            .connect h2 {
+                font-size: 35px
+            }
+
+            .email {
+                font-size: 22px
+            }
+
+            footer .wrap {
+                flex-direction: column;
+                gap: 6px
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            html {
+                scroll-behavior: auto
+            }
+        }
+    </style>
 </head>
 
 <body>
-  <nav class="nav-header">
-    <div class="nav-container">
-      <a href="#"><img class="logo-header" src="./img/angagroup.jpg" alt=""></a>
-    </div>
-  </nav>
-
-  <div class="container">
-    <header class="hero fade-in">
-      <img src="./img/seo.jpg" alt="Portrait of Aziz G. Mihliev" class="avatar" />
-      <div>
-        <h1>Aziz G. Mihliev — <span class="pill">Entrepreneur & Builder of Prime-Time Markets</span></h1>
-        <p id="dynamic-subline" class="subline" aria-live="polite">Founder, ANFA Group of Companies</p>
-        <div class="status-bar">
-          <div class="status-badge">
-            <div class="status-dot"></div>Active in 7 ventures
-          </div>
-          <div class="status-badge">
-            <div class="status-dot"></div>UTC+5 Prime Time
-          </div>
+    <a class="skip" href="#main">Skip to content</a>
+    <header style="display: flex; align-items: center; justify-content:center;">
+        <div class="wrap header " >
+            <a class="brand" href="/" style="display:flex;align-items:center">
+            <img src="./img/angagroup.jpg" width="100" height="40" alt="ANFA Group logo" style="vertical-align:middle;margin-left:6px">
+            </a>
         </div>
-      </div>
     </header>
 
-    <main>
-      <section class="companies fade-in" aria-labelledby="companies-title">
-        <h2 id="companies-title" class="section-title">ANFA Group of Companies</h2>
-        <div class="companies-grid">
-          <article class="company-card">
-            <img src="./img/cfu.jpg" alt="Cricket Federation UZ" class="company-logo">
-            <h3>Cricket Federation of Uzbekistan</h3>
-            <p>Building Central Asia's cricket hub.</p>
-            <div class="hover-info">
-              <p>Developing cricket infrastructure and talent pathways in Central Asia.</p>
-              <a href="https://www.cfu.uz" target="_blank" class="visit-btn"> Website</a>
-            </div>
-          </article>
-          <article class="company-card">
-            <img src="./img/anfapharmaceuticals.jpg" alt="ANFA Pharmaceuticals" class="company-logo">
-            <h3>ANFA Pharmaceuticals</h3>
-            <p>Research-led pharmaceutical company developing quality, affordable therapies.</p>
-            <div class="hover-info">
-              <p>Leading pharmaceutical innovation with patient-first approach.</p>
-              <a href="https://www.anfa.uz" target="_blank" class="visit-btn"> Website</a>
-            </div>
-          </article>
-          <article class="company-card">
-            <img src="./img/viava.jpg" alt="Viva Herba" class="company-logo">
-            <h3>Viva Herba</h3>
-            <p>Herbal wellness crafted with science.</p>
-            <div class="hover-info">
-              <p>Science-backed herbal wellness products.</p>
-              <a href="https://www.vivaherba.uz" target="_blank" class="visit-btn"> Website</a>
-            </div>
-          </article>
-          <article class="company-card">
-            <img src="./img/hafna.jpg" alt="Hafna" class="company-logo">
-            <h3>Hafna</h3>
-            <p>New wellness initiative.</p>
-            <div class="hover-info">
-              <p>Follow us for updates.</p>
-              <a href="https://www.hafna.uz" target="_blank" class="visit-btn"> Website</a>
-            </div>
-          </article>
-          <article class="company-card">
-            <img src="./img/anfaprint.jpg" alt="ANFA Print" class="company-logo">
-            <h3>ANFA Print</h3>
-            <p>High-impact print & packaging.</p>
-            <div class="hover-info">
-              <p>Professional printing and packaging services.</p>
-              <a href="https://instagram.com/anfaprint" target="_blank" class="visit-btn"> Instagram</a>
-            </div>
-          </article>
-          <article class="company-card">
-            <img src="./img/anfaclinic.jpg" alt="ANFA Clinic" class="company-logo">
-            <h3>ANFA Clinic</h3>
-            <p>A modern multidisciplinary clinic with experienced specialists.</p>
-            <div class="hover-info">
-              <p>Professional medical services, diagnostics, and treatment using advanced technologies.</p>
-              <a href="https://anfaclinic.uz/" target="_blank" class="visit-btn"> Website</a>
-            </div>
-          </article>
-          <article class="company-card">
-            <img src="./img/mihlievs.jpg" alt="Mihliev's" class="company-logo">
-            <h3>Mihliev's</h3>
-            <p>Strategic ventures and advisory platform.</p>
-            <div class="hover-info">
-              <p>Focusing on sports, health, and consumer markets.</p>
-              <a href="https://www.mihlievs.uz" target="_blank" class="visit-btn"> Website</a>
-            </div>
-          </article>
+    <main id="main">
+        <div class="wrap">
+            <section class="hero" aria-labelledby="name">
+                <div>
+                    <div class="eyebrow">ANFA Group · Tashkent, Uzbekistan</div>
+                    <h1 id="name">Aziz G.<span>Mihliev</span></h1>
+                    <p class="roles">Entrepreneur &amp; builder of prime-time markets.<br>Founder, ANFA Group of
+                        Companies.</p>
+                    <p class="intro">Seven ventures across pharmaceuticals, healthcare, wellness, print, advisory and
+                        cricket development.</p>
+                    <div class="actions"><a class="button" href="#companies">Our companies <span
+                                aria-hidden="true">↓</span></a><a class="button secondary" href="/Mihliev.html">About
+                            me <span aria-hidden="true">→</span></a></div>
+                </div>
+                <figure class="portrait"><img src="./img/seo.jpg" alt="Portrait of Aziz G. Mihliev" width="1000"
+                        height="1000" fetchpriority="high">
+                    <figcaption><span>Aziz G. Mihliev</span><span>Founder · ANFA Group</span></figcaption>
+                </figure>
+            </section>
+
+            <div class="ribbon"><span>Active in 7 ventures</span><span>Pharmaceuticals &amp; healthcare</span><span>Cricket
+                    development</span><span>UTC+5</span></div>
+
+            <section class="section" id="companies" aria-labelledby="companies-title">
+                <div class="section-head">
+                    <div>
+                        <div class="eyebrow">ANFA Group of Companies</div>
+                        <h2 id="companies-title">Ventures built for<br>local markets.</h2>
+                    </div>
+                    <p>Each company works independently, with shared standards of governance and quality.</p>
+                </div>
+
+                <div class="companies">
+                    <article class="company">
+                        <img src="./img/cfu.jpg" alt="Cricket Federation of Uzbekistan logo">
+                        <div>
+                            <h3>Cricket Federation of Uzbekistan</h3>
+                            <p>Building Central Asia's cricket hub.</p>
+                            <p class="detail">Developing cricket infrastructure and talent pathways in Central Asia.</p>
+                        </div>
+                        <a href="https://www.cfu.uz" target="_blank" rel="noopener">Website ↗</a>
+                    </article>
+
+                    <article class="company">
+                        <img src="./img/anfapharmaceuticals.jpg" alt="ANFA Pharmaceuticals logo">
+                        <div>
+                            <h3>ANFA Pharmaceuticals</h3>
+                            <p>Research-led pharmaceutical company developing quality, affordable therapies.</p>
+                            <p class="detail">Leading pharmaceutical innovation with a patient-first approach.</p>
+                        </div>
+                        <a href="https://www.anfa.uz" target="_blank" rel="noopener">Website ↗</a>
+                    </article>
+
+                    <article class="company">
+                        <img src="./img/viava.jpg" alt="Viva Herba logo">
+                        <div>
+                            <h3>Viva Herba</h3>
+                            <p>Herbal wellness crafted with science.</p>
+                            <p class="detail">Science-backed herbal wellness products.</p>
+                        </div>
+                        <a href="https://www.vivaherba.uz" target="_blank" rel="noopener">Website ↗</a>
+                    </article>
+
+                    <article class="company">
+                        <img src="./img/hafna.jpg" alt="Hafna logo">
+                        <div>
+                            <h3>Hafna</h3>
+                            <p>New wellness initiative.</p>
+                            <p class="detail">Follow us for updates.</p>
+                        </div>
+                        <a href="https://www.hafna.uz" target="_blank" rel="noopener">Website ↗</a>
+                    </article>
+
+                    <article class="company">
+                        <img src="./img/anfaprint.jpg" alt="ANFA Print logo">
+                        <div>
+                            <h3>ANFA Print</h3>
+                            <p>High-impact print &amp; packaging.</p>
+                            <p class="detail">Professional printing and packaging services.</p>
+                        </div>
+                        <a href="https://instagram.com/anfaprint" target="_blank" rel="noopener">Instagram ↗</a>
+                    </article>
+
+                    <article class="company">
+                        <img src="./img/anfaclinic.jpg" alt="ANFA Clinic logo">
+                        <div>
+                            <h3>ANFA Clinic</h3>
+                            <p>A modern multidisciplinary clinic with experienced specialists.</p>
+                            <p class="detail">Medical services, diagnostics and treatment using advanced technologies.
+                            </p>
+                        </div>
+                        <a href="https://anfaclinic.uz/" target="_blank" rel="noopener">Website ↗</a>
+                    </article>
+
+                    <article class="company">
+                        <img src="./img/mihlievs.jpg" alt="Mihliev's logo">
+                        <div>
+                            <h3>Mihliev's</h3>
+                            <p>Strategic ventures and advisory platform.</p>
+                            <p class="detail">Focusing on sports, health and consumer markets.</p>
+                        </div>
+                        <a href="https://www.mihlievs.uz" target="_blank" rel="noopener">Website ↗</a>
+                    </article>
+                </div>
+            </section>
         </div>
-      </section>
 
-      <section class="cta fade-in" id="contact">
-        <h4>Let's build prime-time markets together</h4>
-        <p>For partnerships, investment & PPPs (stadium, academy, media): <a href="https://cfu/">president@cfu.uz</a></p>
-        <a class="btn" href="mailto:mihliev@gmail.com">Email Aziz</a>
-      </section>
+        <section class="connect" id="contact">
+            <div class="wrap split">
+                <div>
+                    <div class="eyebrow">Contact</div>
+                    <h2>Let's build prime-time markets together.</h2>
+                </div>
+                <div>
+                    <p>For partnerships, investment and PPPs (stadium, academy, media):</p>
+                    <a class="email" href="mailto:president@cfu.uz">president@cfu.uz ↗</a>
+                    <div class="contacts" style="margin-top:28px">
+                        <a href="mailto:mihliev@gmail.com">Email Aziz <span>↗</span></a>
+                        <a href="/Mihliev.html">About Aziz G. Mihliev <span>→</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
-  </div>
 
-  <footer>
-    © 2025 ANFA Group • Tashkent, Uzbekistan • Integrity-first: governance, safeguarding, KYC/AML
-  </footer>
-
-  <script>
-    const lines = [
-      "Founder, ANFA Group of Companies",
-      "Founder, Cricket Federation of Uzbekistan",
-      "Entrepreneur, ANFA Ventures",
-      "Visionary in Prime-Time Markets"
-    ];
-    let index = 0;
-    const el = document.getElementById("dynamic-subline");
-    setInterval(() => {
-      el.classList.add("fading");
-      setTimeout(() => {
-        index = (index + 1) % lines.length;
-        el.textContent = lines[index];
-        el.classList.remove("fading");
-      }, 400);
-    }, 3000);
-
-    // Fade-in on scroll
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-        }
-      });
-    }, { threshold: 0.2 });
-
-    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
-
-    // Mobile card click behavior
-    const isMobile = window.matchMedia("(max-width: 768px)").matches;
-
-    if (isMobile) {
-      document.querySelectorAll('.company-card').forEach(card => {
-        card.addEventListener('click', () => {
-          document.querySelectorAll('.company-card').forEach(c => c.classList.remove('active'));
-          card.classList.add('active');
-        });
-      });
-
-      document.addEventListener('click', (e) => {
-        if (!e.target.closest('.company-card')) {
-          document.querySelectorAll('.company-card').forEach(c => c.classList.remove('active'));
-        }
-      });
-    }
-  </script>
+    <footer>
+        <div class="wrap"><span>© 2025 ANFA Group · Integrity-first: governance, safeguarding, KYC/AML</span><span>Tashkent,
+                Uzbekistan <span aria-hidden="true">/</span> <a href="#main">Back to top ↑</a></span></div>
+    </footer>
 </body>
+
 </html>
